@@ -1,132 +1,44 @@
-<div align="center">
+![Phuong Nguyen · Applied AI](./header.svg)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Phuong%20Nguyen&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Data%20Science%20%C2%B7%20Data%20Engineering%20%C2%B7%20Applied%20AI&descSize=18&descAlignY=58" width="100%" alt="Phuong Nguyen" />
+I build ML systems that help people decide which listings need human review and which customers to contact. I also work on making LLM agents recover from crashes without repeating actions.
 
-🎓 **M.S. Computer Engineering** @ Iowa State University (expected May 2027)<br/>
-**B.S. Computer Science**, top 2% of graduating class · 1st place, Software Design competition
+**M.S. in Computer Engineering** · Iowa State University · Expected May 2027  
+[LinkedIn](https://www.linkedin.com/in/nhphuong2504) · [Email](mailto:nhphuong@iastate.edu) · [Watch my customer retention demo](https://youtu.be/t083cHw5GV4)
 
-I build ML systems and data pipelines that hold up in production, with reliable data and honest evaluation.
+## Applied AI in production
 
-<a href="https://www.linkedin.com/in/nhphuong2504"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:nhphuong@iastate.edu"><img src="https://img.shields.io/badge/Email-C8102E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://tournova.app"><img src="https://img.shields.io/badge/Tournova-2c5364?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Tournova" /></a>
+**Tractor Zoom · Data Scientist Intern** &nbsp; May – Aug 2026
 
-</div>
+- Increased the share of automated listing decisions from **9.5% to 80.5%** across roughly 76,000 listings a month. The text classifier reached **99.7% precision** on automatic rejections.
+- Combined text with predictions from multiple equipment photos using DINOv3 and ViT. Accuracy across 15 equipment classes rose from **78.7% to 91.7%**.
+- Automated model training, evaluation and promotion with MLflow, Databricks and GitHub Actions.
 
-<br/>
+## Featured projects
 
-## 💼 Experience
+### [Crash recovery for LLM agents](https://github.com/nhphuong2504/cs554-durable-agent)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+What happens if an agent sends an email and crashes before recording success? I built a Python runtime that restores progress from checkpoints and a write-ahead log. Tools use idempotency keys to recognize repeated requests.
 
-### 🚜 Data Scientist Intern · Tractor Zoom
-<sub>May 2026 – Aug 2026 · West Des Moines, IA</sub>
+In local tests with a simulated LLM, the runtime recovered at **112 of 112 crash points** without duplicating an action. A retry baseline without keys produced 20 duplicates.
 
-- Built a cost-sensitive text-classification pipeline, **still in production**, that raised automated listing decisions from **9.5% → 80.5%** (~76K listings/month, est. **$36K/year** saved).
-- Automated training, evaluation and champion–challenger promotion with MLflow, Databricks and GitHub Actions; calibrated thresholds auto-reject at **99.7% precision**.
-- Raised 15-class equipment-schema accuracy from **78.7% → 91.7%** by combining multi-image predictions (DINOv3, ViT) with text.
+### [Customer retention assistant](https://github.com/nhphuong2504/AI-assistant-ver-2) · [Demo](https://youtu.be/t083cHw5GV4)
 
-</td>
-<td width="50%" valign="top">
+If a retailer can contact only 20% of active customers, whom should it prioritize? I combined predicted 90-day inactivity risk with recent spending and made the results available through a LangGraph assistant and FastAPI.
 
-### ☀️ Research Assistant · Iowa State University
-<sub>Jun 2025 – Present · Ames, IA</sub>
+In a retrospective evaluation, the selected customers accounted for **54.1% of prior sales** among customers who later became inactive. Ranking by spending alone captured **34.8%**.
 
-- Found an **11% measurement bias** in a DOE-funded agrivoltaics experiment; a treatment-blind filter cut residual bias to **0.6%** and reversed 3 crop-effect conclusions before publication.
-- Benchmarked anomaly detectors on synthetic clipping; the chosen detector has run unchanged for 8 months under 200+ regression tests.
-- Built the idempotent ELT pipeline behind quarterly DOE and Alliant Energy reporting (see Solar Telemetry Pipeline below).
+### [TreeBoost from scratch](https://github.com/nhphuong2504/gradient-boosting-machine)
 
-</td>
-</tr>
-</table>
+I implemented regression trees and gradient boosting in NumPy to compare how squared, absolute and Huber losses respond to outliers. The repository includes experiments, plots and 30 tests.
 
-<br/>
+## Research and data quality
 
-## 🚀 Selected work
+**Iowa State University · Research Assistant** &nbsp; Jun 2025 – Present
 
-<table>
-<tr>
-<td width="50%" valign="top">
+I found an **11% measurement bias** in a study of crops grown under solar panels. A filter that ignored treatment labels reduced the bias to **0.6%** and changed three conclusions before publication.
 
-### 📉 [Churn Targeting & LLM Agent](https://github.com/nhphuong2504/AI-assistant-ver-2)
+I also built the [solar telemetry pipeline](https://github.com/nhphuong2504/solar-telemetry-pipeline) behind quarterly reporting. It processes **19.25 million** power records and cuts reruns for unchanged months from 394 seconds to 24 seconds.
 
-Budget-constrained customer targeting on 392K transactions, served through FastAPI and a conversational agent.
+---
 
-- At a 20% contact budget, reached **54%** of revenue from later-churned customers vs. 35% for spend ranking (**+19 pp**).
-- 18 leakage-free features, time-based validation: **0.83 AUC**.
-- 8-tool LangGraph agent with read-only text-to-SQL scored **92.5%** on a 40-question benchmark.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-**[Watch the demo →](https://youtu.be/t083cHw5GV4)**
-
-</td>
-<td width="50%" valign="top">
-
-### ⚡ [Solar Telemetry Pipeline](https://github.com/nhphuong2504/solar-telemetry-pipeline)
-
-From monthly inverter CSVs to traceable power records and energy estimates, with explicit data coverage and source lineage.
-
-- Processes **19.25 million input-power records** across 19 monthly scopes.
-- All 28.9M source cells matched on an independent re-check.
-- Reruns of unchanged months take **24s instead of 394s**.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![AWS S3](https://img.shields.io/badge/AWS_S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 🏸 [Tournova](https://github.com/nhphuong2504/shuttle-scheduler)
-
-A badminton tournament operations app that brings registration, draws, court scheduling and live scoring into one workflow, with dedicated workflows for organisers, moderators and participants, backed by database access controls and unit, integration and browser tests.
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TanStack](https://img.shields.io/badge/TanStack_Start-FF4154?style=flat-square&logo=reactquery&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-&nbsp; **[Visit Tournova →](https://tournova.app)**
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 🛠️ Toolbox
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py,sklearn,pytorch,tensorflow,postgres,aws,docker,terraform,githubactions,fastapi,ts,react,supabase,cloudflare&perline=14" alt="Tech stack" />
-</p>
-
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangChain%20%2F%20LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
-![Optuna](https://img.shields.io/badge/Optuna-2C5364?style=flat-square)
-![Causal inference](https://img.shields.io/badge/Causal_inference-2C5364?style=flat-square)
-![Survival analysis](https://img.shields.io/badge/Survival_analysis-2C5364?style=flat-square)
-
-<br/>
-
-## 💡 What I care about
-
-Reliable data, clear evaluation, and systems that remain useful beyond a notebook. My work connects applied ML, data engineering and practical software development.
-
-**Away from the keyboard:** 🏸 badminton · ⚽ Arsenal · 🍜 sharing Vietnamese food and culture.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="" />
+I play badminton and built [Tournova](https://tournova.app) to help organizers manage draws, court schedules and live scores. I also follow Arsenal and love sharing Vietnamese food.

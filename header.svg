@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="208" viewBox="0 0 1080 208" role="img" aria-label="Phuong Nguyen — Applied AI">
+<defs>
+ <linearGradient id="bg"><stop stop-color="#0d172b"/><stop offset="1" stop-color="#12394a"/></linearGradient>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.2" fill="#95efe2" opacity=".2"/></pattern>
+ <g id="point"><circle r="10" fill="#103343" stroke="#72e2d4" stroke-width="2"/><circle r="4" fill="#72e2d4"/></g>
+</defs>
+<rect width="1080" height="208" rx="18" fill="url(#bg)"/>
+<rect x="550" width="510" height="208" fill="url(#dots)"/>
+<g font-family="Inter, Helvetica, Arial, sans-serif" font-weight="700">
+ <text x="48" y="72" font-size="24" letter-spacing="5" fill="#7bead6">APPLIED AI</text>
+ <text x="45" y="149" font-size="66" letter-spacing="-2" fill="#f4f9ff">Phuong Nguyen</text>
+</g>
+<g fill="none" stroke="#65baca" stroke-width="2">
+ <path d="M588 108H996 M684 108C732 108 732 36 780 36H852C900 36 900 108 948 108 M684 108C732 108 732 180 780 180H852C900 180 900 108 948 108" opacity=".55"/>
+ <path d="M588 108H684C732 108 732 36 780 36H852C900 36 900 108 948 108H996" stroke="#72e2d4" stroke-width="4"/>
+</g>
+<use href="#point" x="684" y="108"/><use href="#point" x="780" y="36"/><use href="#point" x="852" y="36"/><use href="#point" x="948" y="108"/>
+<g fill="#649eae"><circle cx="816" cy="108" r="6"/><circle cx="780" cy="180" r="6"/><circle cx="852" cy="180" r="6"/></g>
+<circle cx="996" cy="108" r="19" fill="#ffca80" opacity=".16"/><circle cx="996" cy="108" r="9" fill="#ffca80"/>
+</svg>
