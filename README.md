@@ -2,7 +2,8 @@
 
 I build ML systems that help people decide which listings need human review and which customers to contact. I also work on making LLM agents recover from crashes without repeating actions.
 
-**M.S. in Computer Engineering** · Iowa State University · Expected May 2027  
+**M.S. in Computer Engineering** · Iowa State University · Expected May 2027<br/>
+B.S. in Computer Science · Top 2% of graduating class · First place in Software Design competition<br/>
 [LinkedIn](https://www.linkedin.com/in/nhphuong2504) · [Email](mailto:nhphuong@iastate.edu) · [Watch my customer retention demo](https://youtu.be/t083cHw5GV4)
 
 ## Applied AI in production
