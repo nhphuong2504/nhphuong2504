@@ -32,6 +32,10 @@ In a retrospective evaluation, the selected customers accounted for **54.1% of p
 
 I implemented regression trees and gradient boosting in NumPy to compare how squared, absolute and Huber losses respond to outliers. The repository includes experiments, plots and 30 tests.
 
+### Evaluating LLM judges
+
+When a judge scores the same answer twice, can the training signal change direction? In my [Health RL audit](https://github.com/nhphuong2504/health-rl-reward-audit), the reconstructed advantage changed sign in **267 of 1,181 comparisons**. [RewardScope](https://github.com/nhphuong2504/rewardscope) lets you replay those comparisons offline and check how closely a judge agrees with human preferences.
+
 ## Research and data quality
 
 **Iowa State University · Research Assistant** &nbsp; Jun 2025 – Present
